@@ -19,7 +19,7 @@
 
 | Project Requirement | Data Structure & Algorithm | Implementation File | Time Complexity |
 | :--- | :--- | :--- | :--- |
-| **Social Graph Topology** | Adjacency List ($G = (V, E)$) | `engine/graph.py` | $O(1)$ edge access |
+| **Social Graph Topology** | Adjacency List (G = (V, E)) | `engine/graph.py` | $O(1)$ edge access |
 | **Connection Degree & Shortest Chain** | Breadth-First Search (BFS) | `engine/graph.py` | $O(V + E)$ |
 | **People You May Know** | Jaccard Topological Similarity | `engine/graph.py` | $O(\min(\text{deg}(u), \text{deg}(v)))$ |
 | **Search Autocomplete** | Prefix Trie (Prefix Tree) | `engine/trie.py` | $O(L + K)$ |
