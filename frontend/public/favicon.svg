@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="nodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0095f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="64" height="64" rx="14" fill="url(#bgGrad)"/>
+  <rect width="62" height="62" x="1" y="1" rx="13" fill="none" stroke="#3f3f46" stroke-width="1.5" stroke-opacity="0.6"/>
+
+  <!-- Network Edges -->
+  <line x1="20" y1="20" x2="44" y2="18" stroke="#71717a" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 3"/>
+  <line x1="20" y1="20" x2="18" y2="44" stroke="#71717a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="18" y1="44" x2="44" y2="46" stroke="#71717a" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 3"/>
+  <line x1="20" y1="20" x2="32" y2="32" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="44" y1="18" x2="32" y2="32" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="44" x2="32" y2="32" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Central Academic 'C' Monogram -->
+  <text x="32" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="900" fill="#f8fafc" text-anchor="middle" letter-spacing="-1">C</text>
+
+  <!-- Network Nodes -->
+  <!-- Top Left Node (Royal Blue) -->
+  <circle cx="20" cy="20" r="5" fill="url(#nodeGrad)" stroke="#ffffff" stroke-width="1.5"/>
+  
+  <!-- Top Right Node (Golden Amber) -->
+  <circle cx="44" cy="18" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Bottom Left Node (Emerald) -->
+  <circle cx="18" cy="44" r="4.5" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Bottom Right Node (Purple/Indigo) -->
+  <circle cx="44" cy="46" r="4" fill="#818cf8" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

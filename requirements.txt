@@ -1,0 +1,7 @@
+# ChanakyaLink — Minimal Production Requirements
+# The core DSA engine runs 100% on the Python standard library.
+# Only FastAPI and Uvicorn are required for the web server and REST API.
+
+fastapi>=0.100.0
+uvicorn>=0.20.0
+pydantic>=2.0.0
