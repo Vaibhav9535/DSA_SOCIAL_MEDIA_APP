@@ -42,9 +42,13 @@ pip install -r requirements.txt
 ```
 
 ### 2. Seed Initial University Data
-Populate realistic Chanakya University student profiles, cross-discipline connections, project posts, and threaded comments:
+Populate realistic Chanakya University student profiles, cross-discipline connections, project posts, and threaded comments and create frontend elements:
 ```bash
 python3 seed_data.py
+cd frontend                                                                                                                 
+npm install                                                                                                                 
+npm run build                                                                                                               
+cd ..
 ```
 > *Default password for seeded accounts:* `password123`  
 > *Sample accounts to explore:* `@aravind_n`, `@ananya_s`, `@rohit_v`, `@meera_k`, `@dev_menon`
